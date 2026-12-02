@@ -10,4 +10,6 @@
 - [x] Documented judgment structure and metadata layout (`DOCUMENT_STRUCTURE.md`)
 - [x] Created architectural decision log with Qdrant storage rationale (`decisions.md`)
 - [x] Added database configuration (`config/db_urls.yaml`) and YAML loader (`core/utils.py`)
-- [ ] **(In Progress)** Setting up Qdrant vector database connection and configuration (`vector_store/vector_db.py`)
+- [x] Configured and verified Qdrant vector database connection (`vector_store/vector_db.py`)
+- [x] Designed and implemented Document Ingestion Pipeline (`ingestion/`, `config/ingestion_config.yaml`)
+- [x] Set up `testing/` (`unit/`, `integration/`) with `pytest` and unit tests for `core/`, `vector_store/`, and `ingestion/`
